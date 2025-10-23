@@ -1,4 +1,4 @@
-<h1>React Tabs & Gallery<h1>
+React Tabs & Gallery
 
 Responsive React project with tabs and a dynamic gallery.
 
